@@ -1,1 +1,1 @@
-Alpha Feature Line
+Resolved: Combined Alpha and Beta Feature Lines
