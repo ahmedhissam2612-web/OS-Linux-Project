@@ -250,8 +250,3 @@ EOF
       git add README.md
       git commit -m "Add comprehensive project README"
       git push origin main
-
-```
-
-
-```
