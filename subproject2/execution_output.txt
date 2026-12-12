@@ -1,0 +1,10 @@
+=== 1. Python ===
+Hello from Python on Ubuntu!
+=== 2. Bash ===
+Hello from Bash on Ubuntu!
+=== 3. C ===
+Hello from C on Ubuntu!
+=== 4. C++ ===
+Hello from C++ on Ubuntu!
+=== 5. Java ===
+Hello from Java on Ubuntu!
