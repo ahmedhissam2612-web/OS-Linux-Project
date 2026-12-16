@@ -1,0 +1,10 @@
+./text_test/server.log
+--- Error Line Count ---
+3
+--- Top 3 Unique Sorted Items ---
+apple
+banana
+cherry
+--- Last 2 Lines of Log ---
+INFO: User logged in
+ERROR: Connection failed
