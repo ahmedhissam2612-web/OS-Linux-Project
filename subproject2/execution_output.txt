@@ -1,5 +1,6 @@
 === 1. Python ===
 Hello from Python on Ubuntu!
+Second line added to demonstrate git diff
 === 2. Bash ===
 Hello from Bash on Ubuntu!
 === 3. C ===
