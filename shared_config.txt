@@ -1,1 +1,1 @@
-Alpha Branch Configuration
+Beta Branch Configuration
