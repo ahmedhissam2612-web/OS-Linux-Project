@@ -1,0 +1,37 @@
+===== find: by name =====
+/home/ahmed/OS_Project/subproject1/text_test/server.log
+===== find: by extension (*.txt) =====
+/home/ahmed/OS_Project/subproject1/text_test/search_report.txt
+/home/ahmed/OS_Project/subproject1/text_test/notes.txt
+/home/ahmed/OS_Project/subproject1/text_test/items.txt
+Number of .txt files: 3
+Number of .log files: 1
+
+===== grep: lines containing 'error' in server.log (with line numbers) =====
+2:ERROR: Connection failed
+4:ERROR: Timeout occurred
+6:ERROR: Connection failed
+Matching lines count: 3
+Files containing 'error': 3
+
+===== head: first 3 lines of server.log =====
+INFO: System started
+ERROR: Connection failed
+WARNING: High memory
+===== tail: last 2 lines of server.log =====
+INFO: User logged in
+ERROR: Connection failed
+
+===== sort | uniq -c | sort -rn: item frequency =====
+      2 banana
+      2 apple
+      1 date
+      1 cherry
+Top 3 unique sorted items:
+apple
+banana
+cherry
+Number of unique items: 4
+
+===== wc: lines/words/bytes of server.log =====
+  6  19 137 /home/ahmed/OS_Project/subproject1/text_test/server.log
